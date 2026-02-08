@@ -1,0 +1,5 @@
+﻿  main.c
+main.obj : error LNK2005: main already defined in ConsoleApplication1.obj
+x64\Release\main.obj : warning LNK4042: object specified more than once; extras ignored
+MSVCRT.lib(exe_winmain.obj) : error LNK2001: unresolved external symbol WinMain
+C:\Users\syncm\OneDrive\Desktop\Development\repos\ConsoleApplication1\x64\Release\ConsoleApplication1.exe : fatal error LNK1120: 1 unresolved externals
